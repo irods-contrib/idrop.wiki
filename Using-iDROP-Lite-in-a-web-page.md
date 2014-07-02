@@ -34,3 +34,32 @@ Bulk upload mode will position iDrop lite in a provided target iRODS directory, 
 Note the displayMode value that causes the applet to configure itself in bulk upload mode.  Note as well the absPath value that sets the default iRODS directory for the upload action.
 
 
+## Using applet for bulk download
+
+In bulk download mode, a shopping cart abstraction is utilized.  The main idea is to allow a web interface to build a shopping cart function, stored in HTTPSession as a simple list of selected iRODS paths.  Upon checkout, in the web tier, this stored cart is serialized into an iRODS file in a special 'dot' collection.  There is a jargon library available that can help with the cart serialization.
+
+After the cart is built (covered below) one may invoke iDrop lite with the following tag.  The cart itself is stored in iRODS, and the location of the cart is passed to the applet.  The applet finds the cart data and gets a list of paths, and will download those selected files and collections to a selected local directory.
+
+```XML
+
+<applet code="org.irods.jargon.idrop.lite.iDropLiteApplet" codebase="https://code.renci.org/gf/download/frsrelease/217/2371" archive="idrop-lite-2.0.1-SNAPSHOT-jar-with-dependencies.jar" width="800" height="600">
+<param name="mode" value="2">
+<param name="host" value="fedZone1">
+<param name="port" value="1247">
+<param name="zone" value="fedZone1"><param name="user" value="test1">
+<param name="password" value="a408b69a4749e4a5171694257eeeaf79">
+<param name="absPath" value="">
+<param name="uploadDest" value="">
+<param name="defaultStorageResource" value="">
+<param name="key" value="1404311483449">
+<param name="displayMode" value="3">
+</applet>
+
+
+```
+
+Note the displayMode value of 3 for shopping cart mode as well as the 'key' which is provided by the Jargon supporting library when the shopping cart is serialized.
+
+### Serializing the shopping cart in Jargon
+
+Support for the shopping cart is found in the Jargon-core libraries in the jargon-data-utils subpackage.  Here is the shopping cart service: [(code)](https://github.com/DICE-UNC/jargon/blob/master/jargon-data-utils/src/main/java/org/irods/jargon/datautils/shoppingcart/ShoppingCartService.java)
