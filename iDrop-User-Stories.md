@@ -2,7 +2,7 @@ user stories for iDrop3 web development here, to go with the Mockingbird templat
 
 Stories:
 
-* Main story line for basic functionality 
+* Main story line for basic functionality [here](https://github.com/DICE-UNC/idrop/wiki/Main-navigation-and-home-page-user-stories)
 
 
 We'll use this common template:
