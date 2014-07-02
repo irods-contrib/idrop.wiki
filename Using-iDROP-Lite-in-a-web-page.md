@@ -7,5 +7,9 @@ iDrop runs in several forms.  It can be:
 
 These modes are selected by the applet tag you are passing to iDrop Lite.  iDrop is integrated into your page by including an applet tag in your web page that is dynamically generated.  This tag contains a mode selection, information to set relevant directories, as well as login information.  The login is seamless as it uses a one time temporary password that is passed to the applet.
 
+## Using applet for bulk upload
+
+
+
 
 
