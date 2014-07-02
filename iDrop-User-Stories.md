@@ -7,24 +7,24 @@ Stories:
 
 We'll use this common template:
 
-Title (one line describing the story)
+**Title (one line describing the story)**
  
-Narrative:
-As a [role]
-I want [feature]
-So that [benefit]
+**Narrative:**
+**As a [role]**
+**I want [feature]**
+**So that [benefit]**
  
-Acceptance Criteria: (presented as Scenarios)
+**Acceptance Criteria: (presented as Scenarios)**
  
-Scenario 1: Title
-Given [context]
-  And [some more context]...
-When  [event]
+**Scenario 1: Title**
+**Given [context]**
+  **And [some more context]...**
+**When  [event]**
 
-Then  [outcome]
-  And [another outcome]...
+**Then  [outcome]**
+  **And [another outcome]...**
  
-Scenario 2: ...
+**Scenario 2: ...**
 
 
 Which you can find here, along with examples of a filled in story
