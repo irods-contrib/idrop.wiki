@@ -62,4 +62,4 @@ Note the displayMode value of 3 for shopping cart mode as well as the 'key' whic
 
 ### Serializing the shopping cart in Jargon
 
-Support for the shopping cart is found in the Jargon-core libraries in the jargon-data-utils subpackage.  Here is the shopping cart service: [(code)](https://github.com/DICE-UNC/jargon/blob/master/jargon-data-utils/src/main/java/org/irods/jargon/datautils/shoppingcart/ShoppingCartService.java)
+Support for the shopping cart is found in the Jargon-core libraries in the jargon-data-utils subpackage.  Here is the shopping cart service: [code](https://github.com/DICE-UNC/jargon/blob/master/jargon-data-utils/src/main/java/org/irods/jargon/datautils/shoppingcart/ShoppingCartService.java)
