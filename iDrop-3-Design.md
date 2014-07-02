@@ -2,7 +2,7 @@
 
 See the mockingbird templates by putting in a GitHub issue with the title 'mocks'!  We'll send you a link.
 
-We have a section in the wiki where we are starting to work on user stories...here.
+We have a section in the wiki where we are starting to work on user stories...[here](https://github.com/DICE-UNC/idrop/wiki/iDrop-User-Stories).
 
 Code is being developed in the idrop 3 code branch at [https://github.com/DICE-UNC/idrop/tree/idrop3](https://github.com/DICE-UNC/idrop/tree/idrop3)
 
