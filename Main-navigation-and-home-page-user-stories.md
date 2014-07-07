@@ -9,7 +9,8 @@ What options are available or on a pop up of some sort as you mouse over or sele
 # Main Design Goals
 
 * Simplify user experience, providing a basic functionality that won't overwhelm users who need the 'drive' or 'drop box' experience
-* Extensible for advanced use cases, especially in metadata editing, handling special file types like workflows or gridded data, images.  Advanced query processing, exposing advanced iRODS features
+* Extensible for advanced use cases, especially in metadata editing, handling special file types like workflows or gridded data, images.  Advanced query processing, exposing advanced iRODS features.  
+* Plug in design?  see http://rarabaolaza.tumblr.com/post/56707155391/a-plugin-based-architecture-for-angularjs-apps
 * iDrop web as a framework with this basic functionality, but easier to extend for forking to create site specific implementations, and supporting, in simple ways, some extesibility
 
 developing the use cases (what functions do you want to do on this view) and how to navigate either in the tree, or to a home page for a file or collection is a good starting point.
