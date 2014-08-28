@@ -4,7 +4,7 @@ iDrop Web allows web browser access to iRODS grids. This is a simple .war file t
 
 ### Step 1 - Download and install .war
 
-A pre-compiled war file is available [here](https://github.com/DICE-UNC/idrop/wiki).  Select iDrop Installers and look for the idrop-web2.war file.  Download it and install it on Tomcat or other container.
+A pre-compiled war file is available [here](https://code.renci.org/gf/download/frsrelease/221/2508/idrop-web2.war).  Select iDrop Installers and look for the idrop-web2.war file.  Download it and install it on Tomcat or other container.
 
 
 ### Step 2 - Configure the app
