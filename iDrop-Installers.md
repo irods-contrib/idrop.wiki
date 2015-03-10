@@ -1,10 +1,10 @@
 ## iDrop Desktop
 
 iDROP desktop is now a downloadable installer program.  
-* [Windows 32 Bit Normal configuration](https://code.renci.org/gf/download/frsrelease/226/2632/iDrop_windows_2_0_1-RC1-003.exe)
-* [Windows 64 Bit Normal Configuration] (https://code.renci.org/gf/download/frsrelease/226/2633/iDrop_windows-x64_2_0_1-RC1-003.exe)
-* [Linux Installer Normal Configuration](https://code.renci.org/gf/download/frsrelease/226/2631/iDrop_unix_2_0_1-RC1-003.sh)
-* [Mac Installer Normal Configuration] (https://code.renci.org/gf/download/frsrelease/226/2630/iDrop_macos_2_0_1-RC1-003.dmg)
+* [Windows 32 Bit Normal configuration](https://code.renci.org/gf/download/frsrelease/227/2637/iDrop_windows_2_0_1-RC1-004.exe)
+* [Windows 64 Bit Normal Configuration] https://code.renci.org/gf/download/frsrelease/227/2638/iDrop_windows-x64_2_0_1-RC1-004.exe)
+* [Linux Installer Normal Configuration](https://code.renci.org/gf/download/frsrelease/227/2636/iDrop_unix_2_0_1-RC1-004.sh)
+* [Mac Installer Normal Configuration] (https://code.renci.org/gf/download/frsrelease/227/2635/iDrop_macos_2_0_1-RC1-004.dmg)
 
 
 
