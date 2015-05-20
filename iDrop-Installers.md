@@ -10,5 +10,5 @@ Older releases available [here] (https://code.renci.org/gf/project/irodsidrop/fr
 
 ## iDrop Web
 
-* [Downloadable war file] (https://code.renci.org/gf/download/frsrelease/223/2628/idrop-web2.war)
+* [Downloadable war file] (https://code.renci.org/gf/download/frsrelease/231/2671/idrop-web2.war)
 * [iDrop etc config file example] (https://code.renci.org/gf/download/frsrelease/223/2629/idrop-web-config2.groovy)
