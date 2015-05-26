@@ -9,7 +9,7 @@ A pre-compiled war file is available [here] (https://code.renci.org/gf/download/
 
 ### Step 2 - Configure the app
 
-iDrop web will look in /etc/idrop-web/ for an idrop-web-config2.groovy file.  Here you can configure the URL that will be used to access the app, as well as login presets of host, zone, port if desired.  A template for this configuration file is available [here] (https://code.renci.org/gf/download/frsrelease/221/2507/idrop-web-config2.groovy)
+iDrop web will look in /etc/idrop-web/ for an idrop-web-config2.groovy file.  Here you can configure the URL that will be used to access the app, as well as login presets of host, zone, port if desired.  A template for this configuration file is available [here] (https://github.com/DICE-UNC/idrop/blob/master/idrop-web/idrop-web-config2.groovy)
 
 The key thing is to set the production host url, like this:
 
