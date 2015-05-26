@@ -19,6 +19,6 @@ Really this value is used to create links within your page, so just make sure it
 
 These values are picked up when Tomcat starts, so you may need to stop and start Tomcat to pick up a value that is changed.  Also make sure the user that is running Tomcat can see this config.  There's no secure info in the config like passwords, it's just options.
 
-Download the idrop-web-config2.groovy file from [here](https://code.renci.org/gf/download/frsrelease/217/2372/idrop-web-config2.groovy).  Copy this text into an /etc/idrop-web/idrop-web-config2.groovy file on your server where Tomcat, or some other container, is running.
+Download the idrop-web-config2.groovy file from [here](https://github.com/DICE-UNC/idrop/blob/master/idrop-web/idrop-web-config2.groovy).  Copy this text into an /etc/idrop-web/idrop-web-config2.groovy file on your server where Tomcat, or some other container, is running.
 
 
